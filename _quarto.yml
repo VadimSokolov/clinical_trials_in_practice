@@ -61,6 +61,7 @@ book:
     - part: "Appendices"
       chapters:
         - appendix-glossary.qmd
+        - appendix-discussion-notes.qmd
 
     - references.qmd
 

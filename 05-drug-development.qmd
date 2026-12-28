@@ -1,6 +1,6 @@
 # Overview of Drug Development {#sec-drug-development}
 
-Most compounds that reach human testing never make it to a pharmacy shelf. The ones that do have typically taken 10 to 15 years from laboratory discovery and billions of dollars to get there, and they can transform (and in many cases save) millions of lives.
+Most compounds that reach human testing never make it to a pharmacy shelf. The ones that do have typically taken 10 to 15 years from laboratory discovery and billions of dollars to get there [@sun2022fails], and they can transform (and in many cases save) millions of lives.
 
 The constraints accumulate. Biology is uncertain: a mechanism that looks compelling in cell culture may fail in animals, and a signal seen in Phase I or II may disappear in larger, more heterogeneous Phase III populations. Safety is non-negotiable, and rare adverse events can emerge only after thousands of exposures, forcing sponsors to design studies large enough to detect clinically meaningful risks. Manufacturing and quality systems must scale from milligrams in a lab to reproducible commercial production, with tight control of impurities, stability, and batch-to-batch consistency. And every step must be documented in a form that regulators can inspect and independently verify.
 
@@ -13,7 +13,7 @@ Development proceeds in stages (see @fig-drug-pipeline), each designed to answer
 
 ```{mermaid}
 %%| label: fig-drug-pipeline
-%%| fig-cap: "The Drug Development Pipeline from Discovery to Market (typical ranges; varies by modality and indication)"
+%%| fig-cap: "The Drug Development Pipeline from Discovery to Market (typical ranges for a whole program phase, which can hold several trials; varies by modality and indication)"
 %%{init: {'flowchart': {'nodeSpacing': 20, 'rankSpacing': 35, 'padding': 8, 'diagramPadding': 20, 'subGraphTitleMargin': {'top': 6, 'bottom': 14}}}}%%
 flowchart TB
 subgraph X[ ]
@@ -47,11 +47,11 @@ In the United States, the gate between preclinical and clinical development is t
 
 Clinical development is traditionally divided into four phases, numbered I through IV. The designations are useful and a little misleading: the boundaries between phases are not sharp, and different types of studies may occur at various points in development.
 
-The ICH E8(R1) guideline offers a complementary classification based on study objectives rather than timing, and the 2021 revision renamed three of the four categories that the original 1997 guideline had called "therapeutic exploratory," "therapeutic confirmatory," and "therapeutic use" (see @fig-phase-objectives and @tbl-ich-objectives) [@ich_e8_r1]. *Human pharmacology* studies assess tolerance, pharmacokinetics, and pharmacodynamics, and increasingly cover immunogenicity, tolerance in patients with renal or hepatic impairment, and cardiac toxicity. *Exploratory* studies explore efficacy, estimate doses, and evaluate biomarkers, patient-reported outcome measures, and adaptive designs. *Confirmatory* studies provide the definitive evidence of efficacy and safety for regulatory approval, and *post-approval* studies refine our understanding of the drug in clinical practice after marketing.
+The ICH E8(R1) guideline offers a complementary classification based on study objectives rather than timing, and the 2021 revision renamed three of the four categories that the original 1997 guideline had called "therapeutic exploratory," "therapeutic confirmatory," and "therapeutic use" (see @fig-phase-objectives and @tbl-ich-objectives) [@ich_e8; @ich_e8_r1]. *Human pharmacology* studies assess tolerance, pharmacokinetics, and pharmacodynamics, and increasingly cover immunogenicity, tolerance in patients with renal or hepatic impairment, and cardiac toxicity. *Exploratory* studies explore efficacy, estimate doses, and evaluate biomarkers, patient-reported outcome measures, and adaptive designs. *Confirmatory* studies provide the definitive evidence of efficacy and safety for regulatory approval, and *post-approval* studies refine our understanding of the drug in clinical practice after marketing.
 
 ```{mermaid}
 %%| label: fig-phase-objectives
-%%| fig-cap: "Relationship Between Phases and Study Objectives"
+%%| fig-cap: "Relationship Between Phases and Study Objectives (solid arrows: the usual progression; dashed arrows: human pharmacology studies that may occur in later phases)"
 %%{init: {'flowchart': {'nodeSpacing': 90, 'rankSpacing': 45, 'padding': 12, 'diagramPadding': 30}}}%%
 flowchart TB
     HP["<b>Phase I</b><br/>Human Pharmacology"]
@@ -82,19 +82,19 @@ ICH E8(R1) also brings *Quality by Design* into clinical studies through *Critic
 
 ## Regulatory Pathways
 
-The standard path runs Phase I, II, and III trials, then a *New Drug Application (NDA)* or *Biologics License Application (BLA)* for FDA review. The agency targets 10 months for a standard review. Not every drug takes that path.
+The standard path runs Phase I, II, and III trials, then a *New Drug Application (NDA)* or *Biologics License Application (BLA)* for FDA review. The agency targets 10 months for a standard review, counted from the 60-day filing date for new molecular entities and original biologics. Not every drug takes that path.
 
-For drugs addressing serious conditions, the FDA offers *expedited programs* that can significantly reduce development time and regulatory burden. Fast Track designation provides more frequent FDA interaction and supports the rolling review of application sections for drugs aimed at an unmet medical need. Breakthrough Therapy status offers more intensive guidance for drugs showing substantial improvement over existing treatments, while Accelerated Approval allows marketing based on surrogate endpoints reasonably likely to predict clinical benefit. Priority Review compresses the final agency review timeline from ten months to six for drugs representing significant advances in care.
+For drugs addressing serious conditions, the FDA offers *expedited programs* that can significantly reduce development time. Fast Track designation provides more frequent FDA interaction and supports the rolling review of application sections for drugs aimed at an unmet medical need. Breakthrough Therapy status offers more intensive guidance for drugs whose preliminary clinical evidence indicates a substantial improvement over existing treatments, while Accelerated Approval allows marketing based on surrogate endpoints reasonably likely to predict clinical benefit, subject to a confirmatory trial and to withdrawal if the benefit is not verified (@sec-phase4). Priority Review compresses the final agency review timeline from ten months to six for drugs representing significant advances in care [@fda_expedited_2014].
 
-These programs can be combined. Breakthrough Therapy designation already carries all of the Fast Track features, and most drugs holding either designation also receive priority review, significantly accelerating the path to patients.
+These programs can be combined. Breakthrough Therapy designation already carries all of the Fast Track features, and many drugs holding either designation also receive priority review, significantly accelerating the path to patients. None of them lowers the legal standard for approval: even accelerated approval, which may rest on a surrogate endpoint, requires the same statutory standards of safety and effectiveness as traditional approval [@fda_expedited_2014].
 
 ## The Target Product Profile
 
-The *Target Product Profile (TPP)* is the label a sponsor intends to earn, written down before the data exist: the indication it will treat, the patient population that will use it, the dosing regimen, the claims that can be made about efficacy and safety, and how it will be positioned against competitors. It is not fixed in stone; it evolves as data accumulates and the commercial environment changes. What it buys is alignment. A development team that has agreed on the intended label can check every planned study against the data that label will require.
+The *Target Product Profile (TPP)* is the label a sponsor intends to earn, written down before the data exist: the indication it will treat, the patient population that will use it, the dosing regimen, the claims that can be made about efficacy and safety, and how it will be positioned against competitors. It is not fixed in stone; it evolves as data accumulate and the commercial environment changes. What it buys is alignment. A development team that has agreed on the intended label can check every planned study against the data that label will require.
 
 ## The Economics of Attrition
 
-Drug development is an exercise in managing failure. Historic data indicated that only about 10% of drugs entering Phase I reached the market. More recent analysis from 2023-2024 shows overall success rates remaining at 6-7% as a composite probability across all phases, held up by higher stability in Phase I and Phase III and dragged down by Phase II, a formidable "valley of death" where nearly three-quarters of all programs fail (@tbl-attrition-rates).
+Drug development is an exercise in managing failure. Historical data indicated that only about 10% of drugs entering Phase I reached the market. More recent analysis from 2023-2024 shows overall success rates of 6-7% as a composite probability across all phases, dragged down by Phase II, a formidable "valley of death" where nearly three-quarters of the programs that enter it fail (@tbl-attrition-rates).
 
 | Stage | Success Rate (2020-2024) | Key Attrition Drivers |
 |-------|---------------------|----------------------|
@@ -106,9 +106,9 @@ Drug development is an exercise in managing failure. Historic data indicated tha
 
 : Clinical Development Success Rates, 2020-2024 Averages [@iqvia_rd_trends_2025] {#tbl-attrition-rates tbl-colwidths="[30,15,55]"}
 
-A Phase III failure is the expensive kind. By the time the program fails, the sponsor has typically invested several hundred million dollars and 5 to 7 years of clinical development [@tufts_cost_2016], and those losses are ultimately borne by successful products and by investors. @sec-economics takes up R&D costs and the economics of attrition in detail.
+A Phase III failure is the expensive kind. By the time the program fails, the sponsor has typically committed a large investment and years of clinical development, and those losses are ultimately borne by successful products and by investors. @sec-economics takes up R&D costs and the economics of attrition in detail.
 
-Attrition also falls unevenly across the industry. *Emerging Biopharma (EBP)* companies originate over half of all new drugs, and they face a significantly more difficult path to approval than their larger counterparts: they receive *Complete Response Letters (CRLs)* from the FDA more frequently [@iqvia_rd_trends_2025]. In 2024, 70% of CRLs were issued for non-clinical reasons such as manufacturing quality, product quality, or chemistry data, but the EBP pattern is distinctive: since 2020, 41% of CRLs for EBP sponsors included clinical reasons, while the share of clinical CRLs for non-EBP companies has declined by 81% [@iqvia_rd_trends_2025]. This suggests that EBPs, strong as they are at scientific innovation, often face challenges with both clinical evidence packages and the industrial-scale regulatory and quality infrastructure required to cross the final approval threshold.
+Attrition also falls unevenly across the industry. *Emerging Biopharma (EBP)* companies originate over half of all new drugs, and they account for more of the publicly disclosed *Complete Response Letters (CRLs)* from the FDA than larger companies do [@iqvia_rd_trends_2025]. In 2024, 70% of CRLs were issued for non-clinical reasons such as manufacturing quality, product quality, or chemistry data, but the EBP pattern is distinctive: since 2020, 41% of CRLs for EBP sponsors included clinical reasons, while for non-EBP companies the share citing clinical reasons fell by 81% between 2020 and 2024, from about five in six of only 6 letters to about one in six of 19 [@iqvia_rd_trends_2025]. This suggests that EBPs, strong as they are at scientific innovation, often face challenges with both clinical evidence packages and the industrial-scale regulatory and quality infrastructure required to cross the final approval threshold.
 
 Programs most often fail because the drug does not meet its primary outcomes, or because an unacceptable safety signal emerges during larger-scale testing. Failure can also be commercial, when market shifts leave a scientifically successful drug unable to compete with existing or emerging standards of care.
 

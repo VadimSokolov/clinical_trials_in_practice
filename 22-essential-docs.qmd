@@ -25,7 +25,7 @@ The sponsor manages the Trial Master File (TMF), the repository of the sponsor's
 | **Financial Disclosure** | TMF | Conflict of interest documentation | Completeness; Accuracy |
 | **Lab Certifications** | TMF + ISF | Lab qualifications | Currency; Scope of certification |
 | **Monitoring Reports** | TMF | Record of sponsor oversight | Timeliness; Issue follow-up |
-| **Drug Accountability** | ISF | IP receipt, dispensing, return | Reconciliation; Temperature logs |
+| **Drug Accountability** | TMF + ISF | IP receipt, dispensing, return | Reconciliation; Temperature logs |
 
 : Critical TMF/ISF Documents for Regulatory Inspection {#tbl-tmf-checklist tbl-colwidths="[25,15,25,35]"}
 
@@ -35,7 +35,7 @@ Under 21 CFR Part 54 [@cfr21_part54], sponsors must collect and, in the marketin
 
 A blood pressure reading without a signature and date is useless; an adverse event narrative without an author cannot be verified. ALCOA is the shorthand for the properties that make a clinical trial record trustworthy. @sec-data-management tabulates the base ALCOA principles in @tbl-alcoa and describes the ALCOA+ and ALCOA++ extensions.
 
-Each record must be *attributable*: it must be clear who created it, when, and under what circumstances. Records must be *legible*, readable and intelligible years later to anyone who needs to review them. They must be *contemporaneous*, created at the time the activity occurred rather than reconstructed from memory days or weeks afterward, and *original*, the first capture of the data, or a certified copy that preserves its content and context, rather than a transcription that might introduce errors [@fda_electronic_systems_2024]. And they must be *accurate*, truthfully reflecting what actually happened.
+Each record must be *attributable*: it must be clear who created it, when, and under what circumstances. Records must be *legible*, readable and intelligible years later to anyone who needs to review them. They must be *contemporaneous*, created at the time the activity occurred rather than reconstructed from memory days or weeks afterward, and *original*, the first capture of the data, or a certified copy that preserves its content and context, rather than a transcription that might introduce errors [@fda_esource_2013; @fda_electronic_systems_2024]. And they must be *accurate*, truthfully reflecting what actually happened.
 
 ALCOA+ and then ALCOA++ added requirements aimed at electronic systems and long-term data integrity. Records must be *complete*, with no missing fields, unexplained gaps, or deleted entries; *consistent*, following the same format and logic across the trial; and *available*, retrievable for review or inspection when needed. They must also be *enduring*, readable throughout the required retention period, which is a challenge when file formats and storage media become obsolete. The second plus adds *traceable*: every value can be followed through its full lifecycle, with audit trails documenting any change.
 
@@ -55,7 +55,7 @@ Missing essential documents can hold up database lock when the gaps bear on part
 
 The commitment to documentation does not end when the last patient leaves or the final report is signed, and retention periods are set by regional regulation rather than by any single global rule. In the United States, FDA 21 CFR 312.57(c) requires sponsors to keep records for two years after a marketing application for the drug is approved or, if none is approved, for two years after investigational shipment and delivery stop and FDA is notified, while 312.62(c) runs an investigator's two years from approval for the indication under investigation or, failing that, from discontinuation of the investigation with FDA notified; the EU Clinical Trials Regulation (536/2014, Article 58) requires the trial master file to be archived for at least 25 years after the trial ends; and ICH E6(R3) defers to the applicable regional requirement, adding that investigators should keep their records until the sponsor says they are no longer needed, if that is later. Because a global trial must satisfy the strictest jurisdiction, sponsors commonly adopt a single retention policy sized to the longest applicable period, which for a trial with EU sites means at least 25 years [@cfr21_312; @eu_ctr_536_2014; @ema_ctr_ctis; @ich_e6r3_2025].
 
-The investigator is responsible for site record retention, the sponsor for the overall TMF. Investigators have faced regulatory action years after their trials concluded, when inspectors discovered that site files had been improperly destroyed or were incomplete.
+The investigator is responsible for site record retention, the sponsor for the overall TMF. Investigators can face regulatory action years after their trials conclude if inspectors find that site files were improperly destroyed or are incomplete.
 
 A large Phase III trial generates tens of thousands of pages across dozens of sites. Monitors spend substantial portions of their visits reviewing regulatory binders, and study coordinators give hours each week to filing, organizing, and reconciling documents. Electronic systems have improved efficiency without eliminating the burden: documents still must be created, reviewed, signed, filed, and retained.
 

@@ -3,3 +3,7 @@
 % (KDP asks for 0.625 in at 301 to 500 pages, references/kdp.md) and 0.7 in outside, 0.75 in above and below, and no trim marks.
 \usepackage[paperwidth=7in,paperheight=10in,textwidth=33pc,textheight=51pc,inner=0.8in,top=0.75in,footskip=0.3in]{geometry}
 % The page number sits 0.3 in below the text block, inside KDP's 0.25 in safe zone (it was flagged outside the margins at footskip default).
+% Give web addresses a little stretch, so that a long one in the reference list breaks early instead of running into the margin.
+% The digits are added as places to break, for addresses that end in a long file name without punctuation.
+\AtBeginDocument{\Urlmuskip=0mu plus 2mu\relax
+  \expandafter\def\expandafter\UrlBreaks\expandafter{\UrlBreaks\do\0\do\1\do\2\do\3\do\4\do\5\do\6\do\7\do\8\do\9}}

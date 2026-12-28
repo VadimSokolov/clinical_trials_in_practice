@@ -33,9 +33,9 @@ Most candidates fail during clinical development, which makes the design and exe
 
 ### The Pipeline Misnomer
 
-The linear "chevron" model (@fig-phase-overview) is a useful high-level roadmap and a "deeply engrained misnomer" that connotes a consistent, unidirectional flow [@wagner_4dm_2018]. In reality, therapeutic development is a "diverse web of failure-prone iterative learning loops" traversed by scientists, physicians, regulators, payers, and patients.
+The linear "chevron" model (@fig-phase-overview) is a useful high-level roadmap and a "deeply engrained misnomer" that connotes a consistent, unidirectional flow [@wagner_4dm_2018]. In reality, therapeutic development is a "diverse web of failure-prone iterative learning loops" traversed by scientists, physicians, regulators, payers, and patients [@wagner_4dm_2018].
 
-The Forum on Drug Discovery, Development, and Translation of the US National Academies of Sciences, Engineering, and Medicine proposed the **Drug Discovery, Development and Deployment Map (4DM)** to capture that complexity (see @fig-4dm-neighborhoods). The 4DM replaces the pipeline with a set of interacting "neighborhoods" (the full map has eight; the simplified view here highlights five: basic science, biomarker development, clinical research, regulatory review, and the medical landscape) in which discoveries in one area can render earlier results irrelevant or open new shortcuts to later stages. The map captures this reality with "reiterative loops," indicating that many "shots on goal" are often required before success is achieved at any step [@wagner_4dm_2018; @wagner_4dm_application_2018].
+The Forum on Drug Discovery, Development, and Translation of the US National Academies of Sciences, Engineering, and Medicine proposed the **Drug Discovery, Development and Deployment Map (4DM)** to capture that complexity (see @fig-4dm-neighborhoods). The 4DM replaces the pipeline with a set of interacting "neighborhoods" (the full map has eight; the simplified view here highlights five: basic science, biomarker development, clinical research, regulatory review, and the medical landscape) in which discoveries in one area can render earlier results irrelevant or open new shortcuts to later stages. The map captures this reality with loops back to earlier steps: several attempts are often required before success is achieved at any one of them [@wagner_4dm_2018; @wagner_4dm_application_2018].
 
 ```{mermaid}
 %%| label: fig-4dm-neighborhoods
@@ -77,7 +77,7 @@ flowchart LR
         N1["Safety, PK,<br/>tolerability<br/>Is it safe?<br/>~20-100<br/>participants"]
     end
     subgraph P2["Phase II"]
-        N2["Efficacy signal,<br/>dose selection<br/>~100-500<br/>participants"]
+        N2["Efficacy signal,<br/>dose selection<br/>~20-300<br/>participants"]
     end
     subgraph P3["Phase III"]
         N3["Pivotal efficacy<br/>& safety<br/>Confirm<br/>benefit-risk<br/>~300-3,000+<br/>participants"]
@@ -91,11 +91,11 @@ flowchart LR
 | Phase | Primary Question | Typical Size | Duration | Key Decisions |
 |-------|------------------|--------------|----------|---------------|
 | Phase I | Is it safe in humans? | 20-100 | 6-12 months | Dose escalation, stopping rules |
-| Phase II | Does it show efficacy? | 100-500 | 1-2 years | Go/no-go, dose selection |
+| Phase II | Does it show efficacy? | 20-300 | 1-2 years | Go/no-go, dose selection |
 | Phase III | Does benefit outweigh risk? | 300-3,000+ | 2-4 years | Primary endpoint, label claims |
 | Phase IV | How does it perform post-market? | Varies | Ongoing | Safety signals, new indications |
 
-: Clinical Trial Phases Overview {#tbl-phases-overview tbl-colwidths="[15,25,15,15,30]"}
+: Clinical Trial Phases Overview. Durations are typical for a single trial; @fig-drug-pipeline gives the time a whole program spends in each phase, which can be longer. {#tbl-phases-overview tbl-colwidths="[15,25,15,15,30]"}
 
 The sequence is cumulative. Phase I establishes that the drug can be given to humans at tolerable doses; Phase II produces the first evidence of therapeutic effect and identifies the dose(s) to carry forward; Phase III confirms that the drug works in a larger, more representative population and characterizes the safety profile sufficiently to support labeling. Phase IV continues surveillance after approval. Each phase has a chapter of its own (@sec-phase1, @sec-phase2, @sec-phase3, @sec-phase4).
 
@@ -141,15 +141,15 @@ A poorly designed protocol creates problems that cannot be fixed during executio
 
 *Statistical design* (@sec-statistical-methods) determines sample size, randomization scheme, and analysis approach, while *adaptive and Bayesian methods* (@sec-adaptive-bayesian) extend it to platform trials and designs that update as data accumulate. *Study design* (@sec-study-design) addresses the broader scientific architecture: parallel vs. crossover, superiority vs. non-inferiority, adaptive vs. fixed. When a concurrent randomized control is impractical, *real-world evidence and external control arms* (@sec-rwe-external-controls) offer an alternative source of comparison. *Protocol benchmarks* (@sec-protocol-benchmarks) examines what makes a protocol operationally feasible.
 
-*Site selection* (@sec-site-selection) identifies the investigators and institutions that will conduct the trial. Regulatory authorization for a Phase III protocol usually rides on an existing IND (as a protocol amendment) in the US, plus Clinical Trial Applications (CTAs) in countries that require them; a new IND is the exception, not the rule, by this stage.
+*Site selection* (@sec-site-selection) identifies the investigators and institutions that will conduct the trial. Regulatory authorization for a Phase III protocol usually rides on an existing Investigational New Drug (IND) application (as a protocol amendment) in the US, plus Clinical Trial Applications (CTAs) in countries that require them; a new IND is the exception, not the rule, by this stage.
 
 ### Startup
 
-Startup runs from regulatory approval to first patient enrollment, and it is one of the more variable and time-consuming phases to plan. The work includes obtaining *ethics committee/IRB approval* (@sec-ethics), negotiating *site contracts* and budgets, *training site staff* on the protocol and systems, and conducting *site initiation visits* to verify readiness; the *logistics and project management* chapter (@sec-logistics) covers the operational mechanics of site activation and vendor coordination. Recent Tufts CSDD benchmarking of site activation and patient enrollment gives sponsors reference metrics for setting realistic startup timelines [@lamberti_enrollment_2024].
+Startup runs from the final protocol to first patient enrollment, partly in parallel with regulatory authorization, and it is one of the more variable and time-consuming phases to plan. The work includes obtaining *ethics committee/IRB approval* (@sec-ethics), negotiating *site contracts* and budgets, *training site staff* on the protocol and systems, and conducting *site initiation visits* to verify readiness; the *logistics and project management* chapter (@sec-logistics) covers the operational mechanics of site activation and vendor coordination. Recent Tufts Center for the Study of Drug Development (CSDD) benchmarking of site activation and patient enrollment gives sponsors reference metrics for setting realistic startup timelines [@lamberti_enrollment_2024].
 
 ### Execution
 
-*Recruitment* (@sec-recruitment) is frequently the most challenging operational element. Enrollment performance varies widely across studies and sites, and recruitment delays remain a leading cause of timeline slippage [@lamberti_enrollment_2024]. Once patients are enrolled, *randomization and blinding* (@sec-randomization) assign them to treatment arms while protecting the integrity of the comparison, and *endpoints* (@sec-endpoints) define what is measured and how success is determined.
+*Recruitment* (@sec-recruitment) is frequently the most challenging operational element. Enrollment performance varies widely across studies and sites, and recruitment delays are a common cause of timeline slippage [@tufts_impact_enrollment_2013]. Once patients are enrolled, *randomization and blinding* (@sec-randomization) assign them to treatment arms while protecting the integrity of the comparison, and *endpoints* (@sec-endpoints) define what is measured and how success is determined.
 
 *Data management* (@sec-data-management) ensures that the information collected is accurate, complete, and ready for analysis, while *monitoring* (@sec-monitoring) provides oversight: verifying that sites are following the protocol, that data matches source documents, and that patient safety is protected. *Safety* (@sec-safety) is a continuous concern throughout execution, since adverse events must be identified, documented, and reported according to regulatory requirements.
 
@@ -184,7 +184,7 @@ flowchart LR
 
 ## How to Use This Book
 
-@fig-book-map lays out the structure, and readers with different backgrounds will want different entry points into it. For a conceptual foundation, start with Part I: history (@sec-history), regulatory (@sec-regulatory), and ethics (@sec-ethics). Part II covers drug development, economics, and the progression through Phases I-IV. Part III treats Phase III design and execution in operational detail, from statistical methods through monitoring and safety, and Part IV covers closeout, the CSR, and regulatory submission. Technology has two chapters of its own: IT infrastructure (@sec-clinical-it) and AI agents (@sec-ai-agents).
+@fig-book-map lays out the structure, and readers with different backgrounds will want different entry points into it. For a conceptual foundation, start with Part I: history (@sec-history), regulatory (@sec-regulatory), and ethics (@sec-ethics). Part II covers drug development, economics, and the progression through Phases I-IV. Part III treats Phase III design and execution in operational detail, from statistical foundations and methods, real-world evidence, and protocol benchmarks through monitoring and safety, and Part IV covers closeout, the CSR, and regulatory submission. Technology has two chapters of its own: IT infrastructure (@sec-clinical-it) and AI agents (@sec-ai-agents).
 
 ```{mermaid}
 %%| label: fig-book-map
